@@ -1,0 +1,7 @@
+livekit-agents
+livekit-plugins-google
+livekit-agents[google]~=1.2
+livekit-plugins-silero
+livekit-plugins-noise-cancellation
+python-dotenv
+requests
